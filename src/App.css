@@ -1,0 +1,37 @@
+nav {
+    background-color: #14532d;
+    color: white;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav div {
+    display: flex;
+    gap: 20px;
+}
+.sak {
+    border: 1px solid gray;
+    padding: 15px;
+    margin: 15px;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea, select {
+    padding: 8px;
+}
+
+button {
+    padding: 10px;
+    background-color: #14532d;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
